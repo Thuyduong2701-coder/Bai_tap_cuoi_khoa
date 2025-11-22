@@ -1,0 +1,281 @@
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Baloo 2', cursive, sans-serif;
+    background-color: #fff0f5;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* Wrapper chính */
+.p-home {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+.c-header {
+    background-color: #ffb6c1;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.c-header h1 {
+    font-size: 36px;
+    color: #800080;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #4b0082;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+nav ul li a:hover {
+    background-color: #dda0dd;
+}
+
+/* Body: Sidebar + Content */
+.c-body {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Sidebar */
+.c-sidebar {
+    width: 200px;
+    background-color: #ffe4e1;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.c-sidebar .c-item {
+    margin-bottom: 15px;
+}
+
+.c-sidebar a {
+    text-decoration: none;
+    color: #8b008b;
+    font-weight: bold;
+}
+
+.c-sidebar a:hover {
+    color: #ff1493;
+}
+
+/* Content */
+.c-content {
+    flex: 1;
+}
+
+/* Banner sản phẩm */
+.c-product-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.c-product-banner .c-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #8b008b;
+}
+
+.c-product-banner .c-more a {
+    text-decoration: none;
+    color: #ff1493;
+    font-weight: bold;
+}
+
+/* Slider wrapper */
+.c-products-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Product card */
+.c-product {
+    background-color: #ffe4e1;
+    border: 2px dotted #ff69b4;
+    border-radius: 15px;
+    width: 200px;
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.2s;
+}
+
+.c-product:hover {
+    transform: scale(1.05);
+}
+
+.c-thumbnail img {
+    width: 150px;
+    border-radius: 10px;
+}
+
+/* Info */
+.c-info {
+    margin-top: 10px;
+}
+
+.c-info .c-name {
+    font-size: 20px;
+    color: #8b008b;
+    margin-bottom: 5px;
+}
+
+.c-info .c-price {
+    font-size: 18px;
+    color: #ff1493;
+    margin-bottom: 10px;
+}
+
+/* Nút Xem chi tiết cute */
+.c-info button {
+    font-family: 'Baloo 2', cursive;
+    background-color: #ff69b4;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s;
+}
+
+.c-info button:hover {
+    background-color: #ff1493;
+    transform: scale(1.1);
+}
+
+/* Footer */
+.c-footer {
+    background-color: #ffb6c1;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+    font-weight: bold;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: white;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    height: 45px;
+}
+
+.menu a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+
+.header-right input {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.btn-login {
+    margin-left: 15px;
+    padding: 6px 12px;
+}
+
+/* Layout tổng */
+.page-container {
+    display: flex;
+    margin-top: 30px;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 150px;
+    padding: 20px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 8px 0;
+    text-decoration: none;
+    color: #666;
+}
+
+/* Product layout */
+.product-container {
+    flex: 1;
+    padding: 20px 50px;
+}
+
+.product-wrapper {
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+.product-image img {
+    width: 300px;
+    border-radius: 6px;
+}
+
+.product-info {
+    max-width: 400px;
+}
+
+.product-name {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: red;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.quantity-block input {
+    width: 60px;
+    padding: 5px;
+    margin-left: 10px;
+}
+
+.btn-add-cart {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #1b57d1;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+.btn-back {
+    margin-left: 10px;
+    padding: 10px 20px;
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bó hoa len - Tiệm len Hạnh phúc</title>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+    <style>
+        .product-wrapper { display: flex; gap: 40px; padding: 40px; }
+        .product-img img { width: 280px; }
+        .product-info { max-width: 400px; }
+        .product-name { font-size: 28px; font-weight: bold; margin-bottom: 15px; }
+        .product-price { font-size: 22px; color: red; margin-bottom: 8px; }
+        .product-old-price { text-decoration: line-through; color: #777; font-size: 16px; }
+        .product-sale { color: #e74c3c; font-size: 16px; }
+        .qty-box input { width: 60px; padding: 6px; margin-top: 10px; }
+        .btn-add { background: #2a62ff; color: white; padding: 10px 20px; border: none; margin-top: 20px; cursor: pointer; }
+        .btn-back { margin-left: 10px; padding: 10px 20px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<div class="p-product">
+    <header class="c-header">
+        <h1>Bó hoa len</h1>
+        <nav>
+            <ul>
+                <li><a href="homepage.html">Trang chủ</a></li>
+                <li><a href="homepage.html#c-products-container">Sản phẩm</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="c-body">
+        <div class="c-sidebar">
+            <div class="c-item"><a href="#">Hot Sale</a></div>
+            <div class="c-item"><a href="#">Sản phẩm mới</a></div>
+            <div class="c-item"><a href="#">Ưu đãi</a></div>
+        </div>
+
+        <div class="c-content">
+            <div class="product-wrapper">
+                <div class="product-img">
+                    <img src="images/Bó hoa.webp" alt="Bó hoa len">
+                </div>
+
+                <div class="product-info">
+                    <div class="product-name">Bó hoa len</div>
+
+                    <div class="product-price">150.000 ₫</div>
+
+                    <div class="product-description">
+                        <p>Một bó hoa len handmade xinh xắn, thích hợp làm quà tặng hoặc trang trí phòng.</p>
+                    </div>
+
+                    <div class="qty-box">
+                        <label>Số lượng:</label><br>
+                        <input type="number" value="1" min="1">
+                    </div>
+
+                    <button class="btn-add" onclick="alert('Đã thêm vào giỏ hàng!')">Add to Cart</button>
+                    <button class="btn-back" onclick="window.location.href='homepage.html'">Quay lại</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="c-footer">
+        Bản quyền © 2025 Tiệm len Hạnh phúc
+    </footer>
+</div>
+
+</body>
+</html>
